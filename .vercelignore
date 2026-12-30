@@ -1,0 +1,4 @@
+data/embeddings.local.json
+scripts/
+tests/
+.git/
