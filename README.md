@@ -60,3 +60,9 @@ A JSON object with name, description, documents (id, title, text) and queries (i
 
 MiniLM model: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 (Apache-2.0).
 Browser conversion: https://huggingface.co/Xenova/all-MiniLM-L6-v2.
+
+## Live application
+
+https://retrievallab-five.vercel.app
+
+Verified in Chrome with real quantized MiniLM inference on the production URL, hybrid search and a 390px viewport. The first browser run included initial model download and took 83.35 seconds in the test environment.
