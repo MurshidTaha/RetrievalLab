@@ -66,3 +66,7 @@ Browser conversion: https://huggingface.co/Xenova/all-MiniLM-L6-v2.
 https://retrievallab-five.vercel.app
 
 Verified in Chrome with real quantized MiniLM inference on the production URL, hybrid search and a 390px viewport. The first browser run included initial model download and took 83.35 seconds in the test environment.
+
+## Engineering case study
+
+[Muhammad Taha’s project case study](https://tahagillani.me/projects/retrievallab) presents the architecture, verified results and scope of this project.
